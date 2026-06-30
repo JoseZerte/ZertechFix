@@ -108,3 +108,6 @@ export class AppComponent {
     window.open(this.waLink, '_blank');
   }
 }
+
+export class App {
+}
